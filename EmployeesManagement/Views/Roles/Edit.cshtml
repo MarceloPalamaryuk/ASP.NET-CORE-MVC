@@ -1,0 +1,21 @@
+@model EmployeesManagement.Models.Role
+@{
+    ViewData["Title"] = "Editar cargo";
+}
+<h1>Editar Cargo</h1>
+<input type="hidden" asp-for="Id" />
+<form asp-action="Edit" method="post">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <div class="mb-3">
+        <label asp-for="cargo" class="form-label"></label>
+        <input asp-for="cargo" class="form-control" />
+        <span asp-validation-for="cargo" class="text-danger"></span>
+    </div>
+    <div class="mb-3 form-check">
+        <label asp-for="Ativo" class="form-check-label"></label>
+        <input asp-for="Ativo" class="form-check-input" />
+        <span asp-validation-for="Ativo" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Guardar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>

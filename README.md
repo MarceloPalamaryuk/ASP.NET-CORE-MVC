@@ -10,7 +10,9 @@ dotnet ef
 
 dotnet tool install --global dotnet-ef
 
-(Adicionar tabela na ApplicationDbContext)
+- criar modelos
+- Adicionar modelo na ApplicationDbContext)
+
 dotnet ef migrations add CriarTabelaEmployees
 dotnet ef database update
 
